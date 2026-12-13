@@ -4,7 +4,7 @@
 
 ### 1. Enable Console On Discord
 
-1. Click `Win + R` {run}
+1. Click On `Win + R` {run}
 2. Paste `%appdata%/discord/`
 3. Right Click `settings.json` and Open with notepad
 4. Paste the entire script and press Enter.
@@ -29,7 +29,7 @@ G": true,
 ### 2. Enable Vr Status Script
 
 1. Open Discord
-2. Click `Ctrl + Shift + I` to Open Console
+2. Click On `Ctrl + Shift + I` to Open Console
 3. Go To Console
 4. Paste the entire script and press Enter.
 
@@ -347,4 +347,4 @@ allow pasting
 })();
 ```
 
-5. Success? Refresh Discord and check your profile badges!
+5. Click On `VR` without Unload and Click On Anything
