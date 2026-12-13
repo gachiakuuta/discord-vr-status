@@ -25,11 +25,15 @@ G": true,
 "chromiumSwitches": {}
 }
 ```
-6. Open Developer Console:
-   - `Ctrl + Shift + I` (Windows/Linux) or `Cmd + Option + I` (Mac)
-   - Or right-click > Inspect > Console tab.
-7. Change `house_id` to your preferred house (`1`, `2` or `3`).
-8. Paste the entire script and press Enter.
+
+### 2. Enable Vr Status Script
+
+1. Open Discord
+2. Click `Ctrl + Shift + I` to Open Console
+3. Go To Console
+4. Paste the entire script and press Enter.
+
+`allow pasting`
 
 ```js
 let wreq = webpackChunkdiscord_app.push([[Symbol()],{},r=>r]);
