@@ -2,6 +2,8 @@
 
 ## Usage Instructions
 
+1.How To Enable Developer Tools on Discord
+
 1. Click `Win + R` {run}
 2. Paste `%appdata%/discord/`
 3. Right Click `settings.json` and Open with notepad
