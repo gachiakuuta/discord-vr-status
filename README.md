@@ -9,7 +9,7 @@
 3. Right Click `settings.json` and Open with notepad
 4. Paste the entire script and press Enter.
 
-```
+```js
 {
 "IS_MAXIMIZED": true,
 "IS_MINIMIZED": false,
