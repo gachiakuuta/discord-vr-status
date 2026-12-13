@@ -33,8 +33,12 @@ G": true,
 3. Go To Console
 4. Paste the entire script and press Enter.
 
-`allow pasting`
+1. Paste This First
+```bash
+allow pasting
+```
 
+2. Paste Vr Status Script
 ```js
 (() => {
 	"use strict";
