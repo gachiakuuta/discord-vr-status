@@ -1,4 +1,4 @@
-# Discord Vr Status Script
+# Discord Vr Status
 
 ## Usage Instructions
 
